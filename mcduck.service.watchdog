@@ -1,11 +1,11 @@
 [Unit]
-Description=Freqtrade Daemon
+Description=McDuck Pond Bot
 After=network.target
 
 [Service]
 # Set WorkingDirectory and ExecStart to your file paths accordingly
 # NOTE: %h will be resolved to /home/<username>
-WorkingDirectory=%h/freqtrade
+WorkingDirectory=%h/mcduck
 ExecStart=/usr/bin/freqtrade trade --sd-notify
 
 Restart=always

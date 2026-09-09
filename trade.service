@@ -1,5 +1,5 @@
 [Unit]
-Description=Freqtrade Daemon
+Description=McDuck Pond Bot
 After=network.target
 
 [Service]
